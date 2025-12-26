@@ -7,7 +7,7 @@ namespace App\Services\Auth;
 use App\Models\User;
 use App\Repositories\User\UserRepository;
 
-final readonly class VerifyEmailService
+final readonly class MarkedUserVerifyService
 {
     public function __construct(
         private UserRepository $userRepository,
