@@ -2,10 +2,10 @@
     "mcpServers": {
         "laravel-boost": {
             "command": "php",
-            "args": [
-                "artisan",
-                "boost:mcp"
-            ]
+            "args": ["artisan", "boost:mcp"]
+        },
+        "laravel-user": {
+            "url": "http://localhost:8000/mcp/user"
         }
     }
 }

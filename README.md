@@ -70,6 +70,46 @@ composer test
 
 You should see 100% test coverage and all quality checks passing.
 
+## MCP Server (AI Integration)
+
+This starter kit includes a fully functional **Model Context Protocol (MCP)** server for AI integration. AI clients like Claude, ChatGPT, and Cursor can connect to your application and interact with your data.
+
+### Available MCP Endpoint
+
+- `/mcp/user` - User management server with tools, resources, and prompts
+
+### Testing the MCP Server
+
+Use the built-in MCP Inspector to test and debug your MCP server:
+
+```bash
+php artisan mcp:inspector mcp/user
+```
+
+### Available Tools
+
+| Tool | Description |
+|------|-------------|
+| `list-users` | List users with pagination and filtering |
+| `get-user` | Get user by ID or email |
+| `search-users` | Search users by name or email |
+| `create-user` | Create a new user account |
+| `update-user` | Update user information |
+
+### Connecting AI Clients
+
+Add to your AI client's MCP configuration:
+
+```json
+{
+  "mcpServers": {
+    "laravel-user": {
+      "url": "http://localhost:8000/mcp/user"
+    }
+  }
+}
+```
+
 ## Available Tooling
 
 ### Development
