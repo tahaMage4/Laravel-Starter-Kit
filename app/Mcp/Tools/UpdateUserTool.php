@@ -136,3 +136,4 @@ final class UpdateUserTool extends Tool
         }
     }
 }
+

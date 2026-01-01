@@ -244,3 +244,4 @@ it('can list user tools via HTTP', function (): void {
         ->toContain('create-user')
         ->toContain('update-user');
 });
+

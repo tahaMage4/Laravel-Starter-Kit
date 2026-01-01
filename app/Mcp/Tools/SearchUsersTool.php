@@ -109,3 +109,4 @@ final class SearchUsersTool extends Tool
         return 'email';
     }
 }
+

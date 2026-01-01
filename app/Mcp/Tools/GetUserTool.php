@@ -80,3 +80,4 @@ final class GetUserTool extends Tool
         ]);
     }
 }
+
